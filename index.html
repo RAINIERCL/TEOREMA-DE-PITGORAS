@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitágoras Lab — Práctica y Examen Interactivo</title>
+    <meta name="description" content="Aplicación educativa interactiva para dominar el Teorema de Pitágoras con 36 problemas de práctica guiada, 30 de examen, ilustraciones a escala, Modo Proyector y barra flotante Plumones.">
+    <meta property="og:title" content="Pitágoras Lab — Práctica y Examen Interactivo">
+    <meta property="og:description" content="Domina el Teorema de Pitágoras con 66 problemas ilustrados paso a paso, pantalla completa y herramientas de pizarra para proyector.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230f172a%22/><path d=%22M24 76 L24 24 L76 76 Z%22 fill=%22none%22 stroke=%22%23facc15%22 stroke-width=%228%22 stroke-linejoin=%22round%22/><path d=%22M24 62 L38 62 L38 76%22 fill=%22none%22 stroke=%22%2338bdf8%22 stroke-width=%225%22/></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body class="drafting-grid text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
